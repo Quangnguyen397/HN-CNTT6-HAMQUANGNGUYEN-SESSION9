@@ -1,0 +1,19 @@
+body{
+    border: 1px solid;
+    background-color: #F0F0F0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+div {
+    display: flex;
+    justify-content: center;
+    border: none;
+    background-color: #2ECC71;
+    color: white;
+    padding: 20px;
+    width: calc(100% / 4 - 60px);
+}
